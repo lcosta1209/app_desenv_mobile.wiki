@@ -48,13 +48,13 @@ O **Atendi+** digitaliza o processo de atendimento, permitindo:
 
 ## **Telas do Aplicativo**
 **Tela de Login:**  
-![Tela de Login](Captura%20de%20tela%202025-10-31%20223623.png)
+<img width="165" height="376" alt="Captura de tela 2025-10-31 223623" src="https://github.com/user-attachments/assets/4a49f6bc-eba6-4b22-98b5-b2e4c5b63f5c" />
 
 **Tela da Fila de Atendimento:**  
-![Fila de Atendimento](Captura%20de%20tela%202025-10-31%20223631.png)
+<img width="161" height="373" alt="Captura de tela 2025-10-31 223631" src="https://github.com/user-attachments/assets/fad1b947-8ae1-4bb1-909c-8f7443f3efa3" />
 
 **Tela de Menu Principal:**  
-![Menu Principal](Captura%20de%20tela%202025-10-31%20223639.png)
+<img width="160" height="342" alt="Captura de tela 2025-10-31 223639" src="https://github.com/user-attachments/assets/30f0cf60-fa9d-4189-8587-a512a6468abb" />
 
 ---
 
