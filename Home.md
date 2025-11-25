@@ -49,8 +49,6 @@ O **Atendi+** digitaliza o processo de atendimento, permitindo:
 
 ## **Telas do Aplicativo**
 
-# Telas do Aplicativo — Atendi+
-
 ## Tela de Login
 <img src="https://raw.githubusercontent.com/lcosta1209/app_desenv_mobile/main/login.png" width="250">
 
