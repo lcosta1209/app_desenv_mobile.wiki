@@ -1,5 +1,5 @@
 # **Atendi+**
-
+![alt](url)
 ---
 
 ## **Descrição do Projeto**
@@ -50,31 +50,29 @@ O **Atendi+** digitaliza o processo de atendimento, permitindo:
 
 ## **Telas do Aplicativo**
 
-**Tela de Login:**
+# Telas do Aplicativo — Atendi+
 
-<img src="./docs/assets/log_in.png" alt='Tela de Login' height="400" width="200">
+## Tela de Login
+<img src="https://raw.githubusercontent.com/lcosta1209/app_desenv_mobile/main/login.png" width="250">
 
-**Tela de Cadastro:** 
+## Tela de Cadastro
+<img src="https://raw.githubusercontent.com/lcosta1209/app_desenv_mobile/main/cadastro.png" width="250">
 
-<img src="./docs/assets/cadastro.png" alt='Tela de Cadastro' height="400" width="200">
+## Menu Principal
+<img src="https://raw.githubusercontent.com/lcosta1209/app_desenv_mobile/main/menu.png" width="250">
 
-**Tela de Menu Principal:**  
+## Tela Acessar Fila
+<img src="https://raw.githubusercontent.com/lcosta1209/app_desenv_mobile/main/acessar-fila.png" width="250">
 
-<img src="./docs/assets/home.png" alt='Menu Principal' height="400" width="200">
+## Tela da Fila
+<img src="https://raw.githubusercontent.com/lcosta1209/app_desenv_mobile/main/fila.png" width="250">
 
+## Tela de Notificações
+<img src="https://raw.githubusercontent.com/lcosta1209/app_desenv_mobile/main/notifi.png" width="250">
 
-**Tela da Fila de Atendimento:**  
+## Modal Sair da Fila
+<img src="https://raw.githubusercontent.com/lcosta1209/app_desenv_mobile/main/sair-fila.png" width="250">
 
-<img src="./docs/assets/fila.png" alt='Tela de Fila de Atendimento' height="400" width="200">
-
-
-**Card de Notificações:** 
-
-<img src="./docs/assets/notif.png" alt='Card de Notificações' height="400" width="200">
-
-**Modal de Confirmação:** 
-
-<img src="./docs/assets/sair_fila.png" alt='Modal de Confirmação' height="400" width="200">
 
 ---
 
