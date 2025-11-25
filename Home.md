@@ -1,5 +1,4 @@
 # **Atendi+**
-![alt](url)
 ---
 
 ## **Descrição do Projeto**
